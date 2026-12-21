@@ -68,3 +68,18 @@ main.page {
 section[id] {
   scroll-margin-top: 1rem;
 }
+
+/* Tabelle: auf schmalen Bildschirmen kompakter, damit alle vier Spalten sichtbar bleiben */
+#emissions-table th button {
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  #emissions-table {
+    font-size: 0.8125rem;
+  }
+
+  #emissions-table > :not(caption) > * > * {
+    padding: 0.5rem 0.3rem;
+  }
+}

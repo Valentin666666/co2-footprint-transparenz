@@ -2,6 +2,7 @@
 <html lang="de" dir="ltr">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CO₂-Transparenz – Emissionen von Ländern und Unternehmen</title>
   <meta name="description" content="Fiktive CO₂-Emissionsdaten von Ländern und Unternehmen im Überblick.">
@@ -32,14 +33,14 @@
             <li class="nav-item"><a class="nav-link" href="impressum.html">Impressum</a></li>
             <li class="nav-item"><a class="nav-link" href="datenschutz.html">Datenschutz</a></li>
           </ul>
-          <form class="d-flex align-items-center gap-2" onsubmit="return false">
+          <div class="d-flex align-items-center gap-2">
             <label class="form-label small mb-0" for="direction-select">Schreibrichtung</label>
             <select class="form-select form-select-sm w-auto" id="direction-select">
               <option value="auto">Automatisch</option>
               <option value="ltr">Links nach rechts</option>
               <option value="rtl">Rechts nach links</option>
             </select>
-          </form>
+          </div>
         </div>
       </div>
     </nav>
@@ -74,12 +75,44 @@
 
           <section id="daten" class="mb-5">
             <h2 class="h3">Daten</h2>
-            <p class="text-body-secondary">Hier folgt die sortier- und filterbare Tabelle.</p>
+            <p>
+              Jahresemissionen 2024 in Millionen Tonnen CO₂ (Mio. t). Ein Klick auf eine Spaltenüberschrift sortiert die Tabelle, ein zweiter Klick kehrt die Reihenfolge um.
+            </p>
+            <div class="row g-3 mb-3">
+              <div class="col-12 col-md-7">
+                <label for="filter-text" class="form-label">Unternehmen suchen</label>
+                <input type="search" id="filter-text" class="form-control" maxlength="50"
+                       autocomplete="off" spellcheck="false" placeholder="z. B. Stahl">
+              </div>
+              <div class="col-12 col-md-5">
+                <label for="filter-land" class="form-label">Land</label>
+                <select id="filter-land" class="form-select">
+                  <option value="">Alle Länder</option>
+                </select>
+              </div>
+            </div>
+            <p id="filter-status" class="small text-body-secondary" aria-live="polite"></p>
+            <div class="table-responsive">
+              <table class="table table-striped table-hover align-middle" id="emissions-table">
+                <caption class="visually-hidden">Fiktive CO₂-Emissionen von Unternehmen nach Land und Branche</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" aria-sort="ascending"><button type="button" class="btn btn-link p-0 text-reset text-decoration-none fw-semibold" data-sort="unternehmen">Unternehmen <span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" aria-sort="none"><button type="button" class="btn btn-link p-0 text-reset text-decoration-none fw-semibold" data-sort="land">Land <span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" aria-sort="none" class="d-none d-sm-table-cell"><button type="button" class="btn btn-link p-0 text-reset text-decoration-none fw-semibold" data-sort="branche">Branche <span class="sort-indicator" aria-hidden="true"></span></button></th>
+                    <th scope="col" aria-sort="none" class="text-end"><button type="button" class="btn btn-link p-0 text-reset text-decoration-none fw-semibold" data-sort="emissionen">Mio. t CO₂ <span class="sort-indicator" aria-hidden="true"></span></button></th>
+                  </tr>
+                </thead>
+                <tbody id="emissions-body"></tbody>
+              </table>
+            </div>
+            <noscript><p class="text-danger">Für die Tabelle wird JavaScript benötigt.</p></noscript>
           </section>
 
           <section id="methodik" class="mb-5">
             <h2 class="h3">Methodik</h2>
-            <p class="text-body-secondary">Hier folgt die Beschreibung, wie die Beispieldaten entstanden sind.</p>
+            <p>Alle Unternehmen sind erfunden, die Zahlen frei gewählt. Die Länder sind real, die Zuordnung ist aber ausgedacht. Eine Aussage über echte Emissionen ist daraus nicht ableitbar.</p>
+            <p>Eingaben im Suchfeld werden bereinigt, in der Länge begrenzt und nur als Text verarbeitet. Sie werden nie als HTML interpretiert.</p>
           </section>
         </div>
       </div>
@@ -98,5 +131,7 @@
   </footer>
 
   <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/table.js"></script>
 </body>
 </html>

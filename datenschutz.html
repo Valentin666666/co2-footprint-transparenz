@@ -2,6 +2,7 @@
 <html lang="de" dir="ltr">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutz – CO₂-Transparenz</title>
   <meta name="description" content="Datenschutz der Beispielseite CO₂-Transparenz.">
@@ -32,14 +33,14 @@
             <li class="nav-item"><a class="nav-link" href="impressum.html">Impressum</a></li>
             <li class="nav-item"><a class="nav-link active" aria-current="page" href="datenschutz.html">Datenschutz</a></li>
           </ul>
-          <form class="d-flex align-items-center gap-2" onsubmit="return false">
+          <div class="d-flex align-items-center gap-2">
             <label class="form-label small mb-0" for="direction-select">Schreibrichtung</label>
             <select class="form-select form-select-sm w-auto" id="direction-select">
               <option value="auto">Automatisch</option>
               <option value="ltr">Links nach rechts</option>
               <option value="rtl">Rechts nach links</option>
             </select>
-          </form>
+          </div>
         </div>
       </div>
     </nav>
