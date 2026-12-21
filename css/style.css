@@ -39,7 +39,7 @@ main.page {
 
 /* Logische Eigenschaften statt left/right: funktionieren in LTR und RTL */
 .local-menu .list-group-item {
-  border-inline-start: 4px solid transparent;
+  border-inline-start: 4px solid var(--bs-border-color);
 }
 
 .local-menu .list-group-item:hover,
