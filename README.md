@@ -1,18 +1,21 @@
-# CO2-Footprint: Transparenz-Webseite
+# CO₂-Transparenz
 
-Fallstudie im Kurs IPWA01-01 (Programmierung von Webanwendungsoberflächen), IU Internationale Hochschule.
+Beispiel-Webanwendung mit fiktiven CO₂-Emissionsdaten von Ländern und Unternehmen. Studienprojekt, alle Zahlen sind erfunden.
 
-## Inhalt
-Responsive Webseite mit sortier- und filterbarer Tabelle (fiktive CO2-Emissionsdaten von Ländern und Unternehmen).
+## Funktionen
 
-## Technik
-HTML5, CSS3, JavaScript, Bootstrap 5
+- Header mit Logo, Titel und globaler Navigation
+- Lokales Menü, das je nach Schreibrichtung (LTR/RTL) links oder rechts steht
+- Responsives Layout mit Bootstrap 5.3
+- Footer mit Impressum und Datenschutz
 
-## Struktur
-- index.html: Startseite
-- css/: Stylesheets
-- js/: Skripte
-- data/: fiktive Emissionsdaten (JSON)
+## Lokal starten
 
-## Hinweis
-Alle Daten sind fiktiv und dienen nur der Fallstudie.
+Die Seite braucht keinen Build. `index.html` im Browser öffnen oder in VS Code mit der Erweiterung "Live Server" starten.
+
+## Aufbau
+
+- `index.html`, `impressum.html`, `datenschutz.html`: die Seiten
+- `css/style.css`: eigene Anpassungen
+- `js/direction.js`: Erkennung und Umschaltung der Schreibrichtung
+- `vendor/bootstrap/`: Bootstrap 5.3 (MIT-Lizenz)

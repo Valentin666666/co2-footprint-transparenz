@@ -1,0 +1,70 @@
+/* Eigene Anpassungen. Bootstrap liefert Grid, Navbar und Komponenten. */
+
+:root {
+  --brand: #198754;
+  --brand-dark: #146c43;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main.page {
+  flex: 1 0 auto;
+}
+
+.site-header .navbar-brand img {
+  width: 40px;
+  height: 40px;
+}
+
+.site-header .navbar-brand {
+  font-weight: 700;
+  color: var(--brand-dark);
+}
+
+/* Lokales Menue: bei breiten Bildschirmen neben dem Inhalt, bei schmalen darueber */
+.local-menu {
+  position: sticky;
+  top: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .local-menu {
+    position: static;
+  }
+}
+
+/* Logische Eigenschaften statt left/right: funktionieren in LTR und RTL */
+.local-menu .list-group-item {
+  border-inline-start: 4px solid transparent;
+}
+
+.local-menu .list-group-item:hover,
+.local-menu .list-group-item:focus {
+  border-inline-start-color: var(--brand);
+}
+
+.site-footer {
+  flex-shrink: 0;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 0.5rem;
+  top: -4rem;
+  z-index: 2000;
+  background: #fff;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--brand);
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+section[id] {
+  scroll-margin-top: 1rem;
+}

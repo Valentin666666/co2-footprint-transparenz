@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum – CO₂-Transparenz</title>
+  <meta name="description" content="Impressum der Beispielseite CO₂-Transparenz.">
+  <link id="bootstrap-css" rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <script src="js/direction.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Header mit Titel, Logo und globaler Navigation -->
+  <header class="site-header border-bottom bg-body-tertiary">
+    <nav class="navbar navbar-expand-md" aria-label="Globale Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logo.svg" alt="" width="40" height="40">
+          <span>CO₂-Transparenz</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#global-nav" aria-controls="global-nav"
+                aria-expanded="false" aria-label="Navigation ein- oder ausblenden">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="global-nav">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="impressum.html">Impressum</a></li>
+            <li class="nav-item"><a class="nav-link" href="datenschutz.html">Datenschutz</a></li>
+          </ul>
+          <form class="d-flex align-items-center gap-2" onsubmit="return false">
+            <label class="form-label small mb-0" for="direction-select">Schreibrichtung</label>
+            <select class="form-select form-select-sm w-auto" id="direction-select">
+              <option value="auto">Automatisch</option>
+              <option value="ltr">Links nach rechts</option>
+              <option value="rtl">Rechts nach links</option>
+            </select>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Inhalt: lokales Menue und Content. Reihenfolge im Quelltext: Menue zuerst.
+       Bei dir="ltr" steht es links, bei dir="rtl" dreht Bootstrap die Zeile, es steht rechts. -->
+  <main class="page py-4" id="inhalt">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <h1 class="h2">Impressum</h1>
+          <h2 class="h5 mt-4">Angaben</h2>
+          <p>Diese Seite ist ein Studienprojekt im Rahmen eines Kurses der IU Internationale Hochschule. Sie wird nicht kommerziell betrieben.</p>
+          <p>Verantwortlich: [Name eintragen]<br>Kontakt: [E-Mail-Adresse eintragen]</p>
+          <h2 class="h5 mt-4">Haftungshinweis</h2>
+          <p>Alle dargestellten CO₂-Werte, Länder- und Unternehmensangaben sind fiktiv. Sie bilden keine realen Emissionen ab und dürfen nicht als Quelle verwendet werden.</p>
+          <p class="mt-4"><a href="index.html">Zurück zur Startseite</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer mit rechtlichen Hinweisen -->
+  <footer class="site-footer border-top bg-body-tertiary py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <p class="small mb-0">© 2026 CO₂-Transparenz. Studienprojekt mit fiktiven Daten.</p>
+      <ul class="nav small">
+        <li class="nav-item"><a class="nav-link px-2" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

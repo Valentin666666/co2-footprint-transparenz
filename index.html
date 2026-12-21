@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CO₂-Transparenz – Emissionen von Ländern und Unternehmen</title>
+  <meta name="description" content="Fiktive CO₂-Emissionsdaten von Ländern und Unternehmen im Überblick.">
+  <link id="bootstrap-css" rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <script src="js/direction.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Header mit Titel, Logo und globaler Navigation -->
+  <header class="site-header border-bottom bg-body-tertiary">
+    <nav class="navbar navbar-expand-md" aria-label="Globale Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logo.svg" alt="" width="40" height="40">
+          <span>CO₂-Transparenz</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#global-nav" aria-controls="global-nav"
+                aria-expanded="false" aria-label="Navigation ein- oder ausblenden">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="global-nav">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Start</a></li>
+            <li class="nav-item"><a class="nav-link" href="impressum.html">Impressum</a></li>
+            <li class="nav-item"><a class="nav-link" href="datenschutz.html">Datenschutz</a></li>
+          </ul>
+          <form class="d-flex align-items-center gap-2" onsubmit="return false">
+            <label class="form-label small mb-0" for="direction-select">Schreibrichtung</label>
+            <select class="form-select form-select-sm w-auto" id="direction-select">
+              <option value="auto">Automatisch</option>
+              <option value="ltr">Links nach rechts</option>
+              <option value="rtl">Rechts nach links</option>
+            </select>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Inhalt: lokales Menue und Content. Reihenfolge im Quelltext: Menue zuerst.
+       Bei dir="ltr" steht es links, bei dir="rtl" dreht Bootstrap die Zeile, es steht rechts. -->
+  <main class="page py-4" id="inhalt">
+    <div class="container">
+      <div class="row g-4">
+        <aside class="col-12 col-md-4 col-lg-3" aria-label="Lokales Menü">
+          <nav class="local-menu">
+            <div class="list-group">
+              <a class="list-group-item list-group-item-action" href="#uebersicht">Übersicht</a>
+              <a class="list-group-item list-group-item-action" href="#daten">Daten</a>
+              <a class="list-group-item list-group-item-action" href="#methodik">Methodik</a>
+            </div>
+            <p class="small text-body-secondary mt-3 mb-0" id="direction-status" aria-live="polite"></p>
+          </nav>
+        </aside>
+
+        <div class="col-12 col-md-8 col-lg-9">
+          <section id="uebersicht" class="mb-5">
+            <h1 class="h2">CO₂-Emissionen im Überblick</h1>
+            <p class="lead">
+              Diese Seite macht sichtbar, welche Länder und Unternehmen wie viel CO₂ pro Jahr ausstoßen.
+            </p>
+            <p>
+              Alle Zahlen sind fiktiv und dienen ausschließlich der Demonstration einer Webanwendung.
+            </p>
+          </section>
+
+          <section id="daten" class="mb-5">
+            <h2 class="h3">Daten</h2>
+            <p class="text-body-secondary">Hier folgt die sortier- und filterbare Tabelle.</p>
+          </section>
+
+          <section id="methodik" class="mb-5">
+            <h2 class="h3">Methodik</h2>
+            <p class="text-body-secondary">Hier folgt die Beschreibung, wie die Beispieldaten entstanden sind.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer mit rechtlichen Hinweisen -->
+  <footer class="site-footer border-top bg-body-tertiary py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <p class="small mb-0">© 2026 CO₂-Transparenz. Studienprojekt mit fiktiven Daten.</p>
+      <ul class="nav small">
+        <li class="nav-item"><a class="nav-link px-2" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
