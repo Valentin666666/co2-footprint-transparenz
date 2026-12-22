@@ -96,7 +96,7 @@
       summe += z.emissionen;
     });
 
-    var text = zeilen.length + " von " + daten.length + " Einträgen, Summe " + zahl.format(summe) + " Mio. t CO₂";
+    var text = "Treffer: " + zeilen.length + " von " + daten.length + " Einträgen, Summe " + zahl.format(summe) + " Mio. t CO₂";
     if (zustand.suche !== "") {
       // Die Eingabe wird als Text angezeigt: zeigt in der Doku, dass Code nicht ausgefuehrt wird
       text += ". Suche: „" + zustand.suche + "“";
